@@ -1,6 +1,5 @@
 ## UI
-* [Angular Material (Google Material design implementation)](https://material.angularjs.org/)
-* [Google Web Design & UI Guidelines](https://developers.google.com/web/fundamentals/design-and-ui/)
+* [Twitter Bootstrap](http://getbootstrap.com)
 
 ## Extensibility
 * [Pytest plugins](http://doc.pytest.org/en/latest/writing_plugins.html)
@@ -9,6 +8,7 @@
   * [pytest implementation](https://github.com/pytest-dev/pytest/blob/master/_pytest/config.py#L998)
 
 ### Flask modular structure
+* [Awesome Flask (curated list of resources and plugins)](https://github.com/humiaozuzu/awesome-flask)
 * [Larger Applications @ Flask](http://flask.pocoo.org/docs/0.12/patterns/packages/)
 * [Modular Applications with Blueprints @ Flask](http://flask.pocoo.org/docs/0.12/blueprints/)
 * [Large Flask app how to by Pallets](https://github.com/pallets/flask/wiki/Large-app-how-to)
