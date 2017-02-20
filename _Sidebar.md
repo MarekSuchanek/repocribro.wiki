@@ -4,3 +4,7 @@
 * [[Future plans]]
 * [[Ideas for extensions]]
 * [[References]]
+
+***
+
+* [[MI-PYT v0.1 specification]]
